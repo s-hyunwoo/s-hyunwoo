@@ -1,6 +1,6 @@
 # Hyunwoo Sim
 
-Undergraduate Researcher, Department of Electrical and Computer Engineering  
+Undergraduate intern, Department of Electrical and Computer Engineering  
 University of Seoul (MLML Lab, Advisor: Prof. Daeho Um)
 
 ## Contact
